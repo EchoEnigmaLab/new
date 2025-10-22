@@ -11,7 +11,7 @@
 <body>
     <h1>REAL TIME VALIDATION USING JS</h1>
     <hr>
-    <form id="loginForm">
+    <form id="loginForm" onsubmit="validate(event)">
         <!-- Fieldset groups related elements in a form -->
         <fieldset>
 
@@ -24,15 +24,15 @@
             <!-- Password input field with a minimum length requirement -->
             <div>
                 <label for="password">Password:</label>
-                <!-- add minlength attribute to ensure the password is at least 8 characters long -->
-                <input type="password" id="password" name="password">
+                <!-- minlength attribute ensures the password is at least 8 characters long -->
+                <input type="password" id="password" name="password" minlength="8">
             </div>
 
             <!-- Age input field with minimum and maximum value requirements -->
             <div>
                 <label for="age">Age:</label>
-                <!-- add min and max attributes define the acceptable range of ages -->
-                <input type="number" id="age" name="age">
+                <!-- min and max attributes define the acceptable range of ages -->
+                <input type="number" id="age" name="age" min="12" max="50">
             </div>
 
             <!-- Submit button for the form -->
